@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi, I'm Swati 👋
 
-<!--
-**Swati1043/Swati1043** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Frontend Developer | React.js | JavaScript | MERN Stack
 
-Here are some ideas to get you started:
+B.Tech IT graduate passionate about building **responsive, user-friendly web applications** and continuously improving my development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+
+**Frontend**
+
+* HTML5
+* CSS3
+* JavaScript
+* React.js
+* Redux Toolkit
+* Bootstrap
+* Tailwind CSS
+
+**Backend**
+
+* Node.js
+* Express.js
+* MongoDB
+* REST APIs
+* JWT Authentication
+
+**Tools & Technologies**
+
+* Socket.IO
+* Git & GitHub
+
+---
+
+## 📌 Featured Projects
+
+* **Social Hub** — Full-stack social media application
+* **PrimeEdge** — React-based web application
+* **Kanban Board** — Task management application
+* **QR Attendance System** — QR-based attendance management system
+
+---
+
+## 🔗 Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/swatipandey1043/)
+
+---
+
+⭐ *Always learning, building, and improving.*
