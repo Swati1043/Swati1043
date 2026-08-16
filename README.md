@@ -1,8 +1,8 @@
 # Hi, I'm Swati 👋
 
-### Frontend Developer | React.js | JavaScript | MERN Stack
+### MERN Stack Developer | Frontend & Backend | React.js | Node.js
 
-B.Tech IT graduate passionate about building **responsive, user-friendly web applications** and continuously improving my development skills.
+B.Tech IT graduate passionate about building responsive, user-friendly web applications across the frontend and backend, and continuously improving my development skills.
 
 ---
 
